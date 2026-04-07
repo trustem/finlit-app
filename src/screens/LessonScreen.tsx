@@ -31,11 +31,10 @@ export function LessonScreen() {
 
   const handleContinue = useCallback(() => {
     if (!lesson) return
-    const finalCorrect = correctCount + (feedback === 'correct' ? 1 : 0)
     if (currentIndex + 1 >= lesson.questions.length) {
       completeLesson(lesson.id, lesson.xpReward)
       navigate(`/result/${lesson.id}`, {
-        state: { correctCount: finalCorrect, total: lesson.questions.length, xp: lesson.xpReward }
+        state: { correctCount, total: lesson.questions.length, xp: lesson.xpReward }
       })
     } else {
       setCurrentIndex(i => i + 1)

@@ -7,7 +7,7 @@ import { ResultScreen } from './screens/ResultScreen'
 function App() {
   return (
     <BrowserRouter>
-      <div className="max-w-md mx-auto min-h-screen bg-white shadow-sm">
+      <div className="w-full max-w-md min-h-screen" style={{ backgroundColor: '#1c1c1c' }}>
         <Routes>
           <Route path="/" element={<HomeScreen />} />
           <Route path="/course/:courseId" element={<LessonsScreen />} />
