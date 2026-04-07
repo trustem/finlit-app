@@ -111,9 +111,9 @@ export function HomeScreen() {
           className="rounded-2xl px-4 py-3 flex items-center justify-between"
           style={{ backgroundColor: '#2EC486' }}
         >
-          <div>
-            <p className="text-green-100 text-xs font-bold uppercase tracking-widest">Курс 1 · Основы</p>
-            <p className="text-white font-extrabold text-base mt-0.5">{course.title}</p>
+          <div className="flex-1 min-w-0 mr-3">
+            <p className="text-green-100 text-xs font-bold uppercase tracking-widest truncate">Курс 1 · Основы</p>
+            <p className="text-white font-extrabold text-base mt-0.5 truncate">{course.title}</p>
           </div>
           <div className="w-10 h-10 bg-white/20 rounded-xl flex items-center justify-center text-xl">
             {course.emoji}
